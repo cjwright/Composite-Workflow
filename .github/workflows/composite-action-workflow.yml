@@ -9,6 +9,6 @@ jobs:
       # REPLACE THE FOLLOWING WITH THE PROPER VALUES
       cjwright 
       Composite-Workflow
-      - uses: cjwright/Composite-Workflow@main
+      uses: cjwright/Composite-Workflow@main
         with:
           PYTHON_VERSION: 3.8
