@@ -7,8 +7,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # REPLACE THE FOLLOWING WITH THE PROPER VALUES
-      - cjwright 
-      - Composites
-      - uses: cjwright/Compositesi@main
+      - uses: cjwright/Composites@main
         with:
           PYTHON_VERSION: 3.8
