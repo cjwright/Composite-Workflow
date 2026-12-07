@@ -9,4 +9,4 @@ jobs:
       # REPLACE THE FOLLOWING WITH THE PROPER VALUES
       - uses: cjwright/Composites@main
         with:
-          PYTHON_VERSION: 3.8
+          PYTHON_VERSION: 3.6
